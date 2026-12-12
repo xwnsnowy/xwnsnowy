@@ -47,15 +47,15 @@ I'm **Thanh**, a software engineering graduate from Vietnam. I build web apps an
 ### GitHub activity
 
 <p align="center">
-  <img src="./assets/stats.svg?v=ef91773622dd" width="395" alt="Public non-fork repositories and stars, contributions, active days, current streak and longest streak over 365 days">
-  <img src="./assets/languages.svg?v=72efb4256fc1" width="395" alt="Share of public non-fork repositories by primary language, excluding unclassified repositories">
+  <img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/stats.svg?v=e39173be5e61" width="395" alt="Public non-fork repositories and stars, contributions, active days, current streak and longest streak over 365 days">
+  <img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/languages.svg?v=72efb4256fc1" width="395" alt="Share of public non-fork repositories by primary language, excluding unclassified repositories">
 </p>
 
-<img src="./assets/activity.svg?v=d738259dc7d5" width="100%" alt="Contributions per seven-day period, labeled by the last day of each period">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/activity.svg?v=6e070932d28c" width="100%" alt="Contributions per seven-day period, labeled by the last day of each period">
 
-<img src="./assets/city.svg?v=9093e9788f1c" width="100%" alt="52 weeks of contributions from left to right. Each row is one day of the week. Taller towers represent more contributions.">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/city.svg?v=bee0c2fe9607" width="100%" alt="52 weeks of contributions from left to right. Each row is one day of the week. Taller towers represent more contributions.">
 
-<img src="./assets/flight.svg?v=db34d61dc8a5" width="100%" alt="Star Run · A spacecraft collects a light for each active day in the past 26 weeks">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/flight.svg?v=db34d61dc8a5" width="100%" alt="Star Run · A spacecraft collects a light for each active day in the past 26 weeks">
 
 <details>
 <summary>How these charts work</summary>
