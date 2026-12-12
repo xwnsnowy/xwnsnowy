@@ -45,6 +45,7 @@ class ProfileTests(unittest.TestCase):
         import re
         body = (t.OUT.parent / 'README.md').read_text()
         assets = re.findall(r'(?:src|srcset)="[^"]*/assets/([^"]+)"', body)
+        assets = [name.split('?')[0] for name in assets]
         self.assertEqual(set(assets), {p.name for p in t.OUT.glob('*.svg')})
         for asset in assets:
             svg = (t.OUT / asset).read_text()
@@ -64,3 +65,13 @@ class ProfileTests(unittest.TestCase):
         links = re.findall(r'href="#([^"]+)"', readme)
         self.assertTrue(links)
         self.assertTrue(set(links) <= targets)
+
+    def test_chart_versioning(self):
+        source = '<img src="./assets/stats.svg"> <img src="./assets/city.svg">'
+        first = t.versioned_readme(source, {'stats': b'first'})
+        self.assertIn('city.svg"', first)
+        self.assertIn('stats.svg?v=', first)
+        self.assertEqual(t.versioned_readme(first, {'stats': b'first'}), first)
+        self.assertNotEqual(t.versioned_readme(first, {'stats': b'next'}), first)
+        with self.assertRaises(ValueError):
+            t.versioned_readme(source + source, {'stats': b'first'})

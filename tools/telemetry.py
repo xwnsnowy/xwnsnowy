@@ -1,7 +1,9 @@
 """Build the profile charts from GitHub's public view. Python standard library only."""
 from collections import Counter
 from datetime import date, timedelta
+from hashlib import sha256
 from html import escape
+import re
 import json
 from math import log1p
 import os
@@ -223,9 +225,27 @@ def render(days, repos, stars, languages):
             'activity': activity(days), 'city': city(days), 'flight': flight(days)}
 
 
+def versioned_readme(text, files):
+    """Only change the cache key for a chart whose bytes have changed."""
+    for name, content in files.items():
+        src = f'./assets/{name}.svg'
+        digest = sha256(content).hexdigest()[:12]
+        pattern = r'src="' + re.escape(src) + r'(?:\?v=[0-9a-f]+)?"'
+        text, count = re.subn(pattern, f'src="{src}?v={digest}"', text)
+        if count != 1:
+            raise ValueError(f'Expected one reference to {src}')
+    return text
+
+
 if __name__ == '__main__':
     charts = render(*collect())
-    OUT.mkdir(exist_ok=True)
+    files = {}
     for name, svg in charts.items():
         ElementTree.fromstring(svg)
-        (OUT / (name + '.svg')).write_text(svg + '\n', encoding='utf-8')
+        files[name] = (svg + '\n').encode('utf-8')
+    readme = OUT.parent / 'README.md'
+    updated = versioned_readme(readme.read_text(encoding='utf-8'), files)
+    OUT.mkdir(exist_ok=True)
+    for name, content in files.items():
+        (OUT / (name + '.svg')).write_bytes(content)
+    readme.write_text(updated, encoding='utf-8')
