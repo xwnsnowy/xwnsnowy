@@ -228,10 +228,12 @@ def render(days, repos, stars, languages):
 def versioned_readme(text, files):
     """Only change the cache key for a chart whose bytes have changed."""
     for name, content in files.items():
-        src = f'./assets/{name}.svg'
+        # github.com/.../raw can drop the query string during redirection.
+        raw = 'https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/'
+        src = f'assets/{name}.svg'
         digest = sha256(content).hexdigest()[:12]
-        pattern = r'src="' + re.escape(src) + r'(?:\?v=[0-9a-f]+)?"'
-        text, count = re.subn(pattern, f'src="{src}?v={digest}"', text)
+        pattern = rf'src="(?:\./|{re.escape(raw)}){re.escape(src)}(?:\?v=[0-9a-f]+)?"'
+        text, count = re.subn(pattern, f'src="{raw}{src}?v={digest}"', text)
         if count != 1:
             raise ValueError(f'Expected one reference to {src}')
     return text

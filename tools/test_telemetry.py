@@ -70,7 +70,7 @@ class ProfileTests(unittest.TestCase):
         source = '<img src="./assets/stats.svg"> <img src="./assets/city.svg">'
         first = t.versioned_readme(source, {'stats': b'first'})
         self.assertIn('city.svg"', first)
-        self.assertIn('stats.svg?v=', first)
+        self.assertIn('https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/stats.svg?v=', first)
         self.assertEqual(t.versioned_readme(first, {'stats': b'first'}), first)
         self.assertNotEqual(t.versioned_readme(first, {'stats': b'next'}), first)
         with self.assertRaises(ValueError):
