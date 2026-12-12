@@ -4,10 +4,10 @@
 </picture>
 
 <p align="center">
-  <a href="#selected-projects">Selected projects</a> &nbsp; · &nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp; · &nbsp;
-  <a href="#github-activity">Activity</a> &nbsp; · &nbsp;
-  <a href="https://github.com/xwnsnowy?tab=repositories">All repositories ↗</a>
+  <a href="#user-content-selected-projects">Selected projects</a> &nbsp; · &nbsp;
+  <a href="#user-content-toolkit">Toolkit</a> &nbsp; · &nbsp;
+  <a href="#user-content-github-activity">Activity</a> &nbsp; · &nbsp;
+  <a href="https://github.com/xwnsnowy?tab=repositories">All repositories</a>
 </p>
 
 ### About me

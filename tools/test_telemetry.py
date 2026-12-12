@@ -54,3 +54,13 @@ class ProfileTests(unittest.TestCase):
             self.assertNotIn('foreignObject', svg)
             ids = {el.get('id') for el in root.iter() if el.get('id')}
             self.assertTrue(set(re.findall(r'url\(#([^)]+)\)', svg)) <= ids)
+
+    def test_profile_navigation(self):
+        import re
+        readme = (t.OUT.parent / 'README.md').read_text()
+        headings = re.findall(r'^### (.+)$', readme, re.MULTILINE)
+        # GitHub prefixes the IDs on the rendered profile with user-content-.
+        targets = {'user-content-' + title.lower().replace(' ', '-') for title in headings}
+        links = re.findall(r'href="#([^"]+)"', readme)
+        self.assertTrue(links)
+        self.assertTrue(set(links) <= targets)
