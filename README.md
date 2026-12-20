@@ -51,11 +51,11 @@ I'm **Thanh**, a software engineering graduate from Vietnam. I build web apps an
   <img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/languages.svg?v=72efb4256fc1" width="395" alt="Share of public non-fork repositories by primary language, excluding unclassified repositories">
 </p>
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/activity.svg?v=2ee8fcceef6e" width="100%" alt="Contributions per seven-day period, labeled by the last day of each period">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/activity.svg?v=3eafa1a736b4" width="100%" alt="Contributions per seven-day period, labeled by the last day of each period">
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/city.svg?v=83b1ff80d8e2" width="100%" alt="52 weeks of contributions from left to right. Each row is one day of the week. Taller towers represent more contributions.">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/city.svg?v=868e717bfd0c" width="100%" alt="52 weeks of contributions from left to right. Each row is one day of the week. Taller towers represent more contributions.">
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/flight.svg?v=abd24656e2e5" width="100%" alt="Star Run · A spacecraft collects a light for each active day in the past 26 weeks">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/flight.svg?v=365c7d33bbb3" width="100%" alt="Star Run · A spacecraft collects a light for each active day in the past 26 weeks">
 
 <details>
 <summary>How these charts work</summary>
