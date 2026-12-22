@@ -12,7 +12,7 @@
 
 ### About me
 
-I'm **Thanh**, a software engineering graduate from Vietnam. I build web apps and explore how AI can help people check their work. In my LangGraph project, you can trace a suggested code change back to the docs. In my TOEIC coach, you can review a missed question in Vietnamese.
+I'm **Nguyễn Tiến Thành** (Tommy Nguyen), also known online as [**xwnsnowy**](https://xwnsnowy.github.io), a software engineering graduate from Vietnam. I build web apps and explore how AI can help people check their work. In my LangGraph project, you can trace a suggested code change back to the docs. In my TOEIC coach, you can review a missed question in Vietnamese.
 
 ### Selected projects
 
