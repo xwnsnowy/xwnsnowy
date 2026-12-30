@@ -47,15 +47,15 @@ I'm **Nguyễn Tiến Thành** (Tommy Nguyen), also known online as [**xwnsnowy*
 ### GitHub activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/stats.svg?v=dcd2bb98603d" width="395" alt="Public non-fork repositories and stars, contributions, active days, current streak and longest streak over 365 days">
+  <img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/stats.svg?v=4392f3c576b4" width="395" alt="Public non-fork repositories and stars, contributions, active days, current streak and longest streak over 365 days">
   <img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/languages.svg?v=ad362b987ac8" width="395" alt="Share of public non-fork repositories by primary language, excluding unclassified repositories">
 </p>
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/activity.svg?v=a5e0585e98a6" width="100%" alt="Contributions per seven-day period, labeled by the last day of each period">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/activity.svg?v=443c2a90197b" width="100%" alt="Contributions per seven-day period, labeled by the last day of each period">
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/city.svg?v=f205b699a1a8" width="100%" alt="52 weeks of contributions from left to right. Each row is one day of the week. Taller towers represent more contributions.">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/city.svg?v=1979255b5510" width="100%" alt="52 weeks of contributions from left to right. Each row is one day of the week. Taller towers represent more contributions.">
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/flight.svg?v=325bd3ba52af" width="100%" alt="Star Run · A spacecraft collects a light for each active day in the past 26 weeks">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/flight.svg?v=0762fd67d276" width="100%" alt="Star Run · A spacecraft collects a light for each active day in the past 26 weeks">
 
 <details>
 <summary>How these charts work</summary>
