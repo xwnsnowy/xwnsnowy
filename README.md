@@ -51,11 +51,11 @@ I'm **Nguyễn Tiến Thành** (Tommy Nguyen), also known online as [**xwnsnowy*
   <img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/languages.svg?v=ad362b987ac8" width="395" alt="Share of public non-fork repositories by primary language, excluding unclassified repositories">
 </p>
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/activity.svg?v=443c2a90197b" width="100%" alt="Contributions per seven-day period, labeled by the last day of each period">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/activity.svg?v=df6dd8b93f6f" width="100%" alt="Contributions per seven-day period, labeled by the last day of each period">
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/city.svg?v=1979255b5510" width="100%" alt="52 weeks of contributions from left to right. Each row is one day of the week. Taller towers represent more contributions.">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/city.svg?v=b0a9f8ccf02d" width="100%" alt="52 weeks of contributions from left to right. Each row is one day of the week. Taller towers represent more contributions.">
 
-<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/flight.svg?v=0762fd67d276" width="100%" alt="Star Run · A spacecraft collects a light for each active day in the past 26 weeks">
+<img src="https://raw.githubusercontent.com/xwnsnowy/xwnsnowy/main/assets/flight.svg?v=f128b58c0f0d" width="100%" alt="Star Run · A spacecraft collects a light for each active day in the past 26 weeks">
 
 <details>
 <summary>How these charts work</summary>
